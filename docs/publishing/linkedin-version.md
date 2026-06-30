@@ -110,6 +110,12 @@ There is also no magic duration.
 
 Run long enough to cross the boundaries that matter to your system: token expiry, cache TTL, log rotation, cleanup jobs, backups, or third-party quota windows.
 
+## When should you run a soak test?
+
+Soak tests are not meant to run after every deployment.
+
+Use fast checks in the normal pipeline. Use soak tests when time is part of the risk: before major releases, after incidents, on critical flows, or after changes to caching, sessions, connection pools, queues, background jobs, logging, retries, or long-running user sessions.
+
 ## A quick checklist
 
 Before running a soak test, define:
@@ -125,10 +131,6 @@ Before running a soak test, define:
 ✅ Clear pass/fail thresholds
 
 ✅ How you will repeat the test after the fix
-
-Soak tests are especially useful after changes to caching, sessions, token refresh, connection pools, queues, background jobs, logging, autoscaling, or retry logic.
-
-They take time, so not every pull request needs one. Use them when **time is part of the risk**.
 
 Before trusting a performance result, ask:
 

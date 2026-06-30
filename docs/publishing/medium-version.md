@@ -189,22 +189,17 @@ The same long-duration pattern appears in many forms:
 
 In each case, normal traffic continues while some resource, state, or time boundary changes underneath it.
 
-## When is a soak test worth running?
+## When should you run a soak test?
 
-Soak tests cost environment time, monitoring effort, and sometimes real money. They should be connected to a risk.
+Soak tests are not meant to run after every deployment.
 
-Consider one when a change affects:
+They are useful, but they are also expensive because they need time, a stable environment, realistic data, and monitoring. For most teams, fast checks such as unit tests, integration tests, smoke tests, and short performance sanity checks are better suited for the regular deployment pipeline.
 
-- Memory ownership or long-running processes
-- Caching and cache eviction
-- Sessions, authentication, or token refresh
-- Database or HTTP connection pools
-- Queues, workers, or background jobs
-- Uploads, logs, temporary files, or disk usage
-- Infrastructure and autoscaling behavior
-- Third-party integrations, quotas, or retry logic
+A soak test is most valuable when time is part of the risk.
 
-Not every pull request needs a 24-hour test. Keep fast checks in the regular pipeline and schedule targeted endurance tests when time is part of the risk.
+Run one before a major release, after a production incident, on a scheduled basis for critical flows, or when a change affects areas that can fail slowly: caching, sessions, token refresh, connection pools, queues, background jobs, logging, autoscaling, retry logic, or long-running user sessions.
+
+The goal is not to test everything for 24 hours after every change. The goal is to use soak testing when a slow failure would be realistic and expensive.
 
 ## A practical checklist
 
