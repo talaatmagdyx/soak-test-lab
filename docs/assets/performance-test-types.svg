@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">Comparison of load, stress, spike, and soak tests</title>
+  <desc id="desc">Four charts show steady expected traffic, traffic increasing until failure, a sudden traffic jump, and normal traffic sustained for a long time.</desc>
+  <rect width="1200" height="680" rx="32" fill="#f5f7fb"/>
+  <text x="64" y="70" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#152238">The four performance tests ask different questions</text>
+  <text x="64" y="105" font-family="Arial, sans-serif" font-size="16" fill="#617087">Traffic level</text>
+
+  <g transform="translate(64 142)">
+    <rect width="510" height="210" rx="20" fill="#ffffff" stroke="#dde4ee"/>
+    <circle cx="34" cy="35" r="15" fill="#dbeafe"/><text x="29" y="41" font-family="Arial" font-size="16" font-weight="700" fill="#2563eb">1</text>
+    <text x="62" y="42" font-family="Arial" font-size="22" font-weight="700" fill="#152238">Load test</text>
+    <text x="62" y="68" font-family="Arial" font-size="14" fill="#617087">Can it handle the expected traffic?</text>
+    <line x1="30" y1="165" x2="480" y2="165" stroke="#d7dee8" stroke-width="2"/>
+    <path d="M30 165 L70 112 L440 112 L480 165" fill="none" stroke="#2563eb" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M70 112 L440 112 L440 165 L70 165 Z" fill="#dbeafe" opacity=".7"/>
+    <text x="300" y="103" font-family="Arial" font-size="12" fill="#2563eb">expected level</text>
+  </g>
+
+  <g transform="translate(626 142)">
+    <rect width="510" height="210" rx="20" fill="#ffffff" stroke="#dde4ee"/>
+    <circle cx="34" cy="35" r="15" fill="#fee2e2"/><text x="29" y="41" font-family="Arial" font-size="16" font-weight="700" fill="#dc2626">2</text>
+    <text x="62" y="42" font-family="Arial" font-size="22" font-weight="700" fill="#152238">Stress test</text>
+    <text x="62" y="68" font-family="Arial" font-size="14" fill="#617087">Where is the breaking point?</text>
+    <line x1="30" y1="165" x2="480" y2="165" stroke="#d7dee8" stroke-width="2"/>
+    <path d="M30 165 L85 151 L150 134 L215 116 L280 95 L345 71 L425 38" fill="none" stroke="#dc2626" stroke-width="7" stroke-linecap="round"/>
+    <path d="M425 38 L455 61 M425 38 L402 68" stroke="#dc2626" stroke-width="5"/>
+    <text x="354" y="94" font-family="Arial" font-size="12" fill="#dc2626">failure</text>
+  </g>
+
+  <g transform="translate(64 398)">
+    <rect width="510" height="210" rx="20" fill="#ffffff" stroke="#dde4ee"/>
+    <circle cx="34" cy="35" r="15" fill="#ffedd5"/><text x="29" y="41" font-family="Arial" font-size="16" font-weight="700" fill="#ea580c">3</text>
+    <text x="62" y="42" font-family="Arial" font-size="22" font-weight="700" fill="#152238">Spike test</text>
+    <text x="62" y="68" font-family="Arial" font-size="14" fill="#617087">What happens when traffic jumps suddenly?</text>
+    <line x1="30" y1="165" x2="480" y2="165" stroke="#d7dee8" stroke-width="2"/>
+    <path d="M30 150 L176 150 L184 47 L318 47 L326 150 L480 150" fill="none" stroke="#ea580c" stroke-width="7" stroke-linejoin="round"/>
+    <text x="215" y="37" font-family="Arial" font-size="12" fill="#ea580c">sudden jump</text>
+  </g>
+
+  <g transform="translate(626 398)">
+    <rect width="510" height="210" rx="20" fill="#eff6ff" stroke="#93b4fb" stroke-width="2"/>
+    <circle cx="34" cy="35" r="15" fill="#ede9fe"/><text x="29" y="41" font-family="Arial" font-size="16" font-weight="700" fill="#7c3aed">4</text>
+    <text x="62" y="42" font-family="Arial" font-size="22" font-weight="700" fill="#152238">Soak test</text>
+    <text x="62" y="68" font-family="Arial" font-size="14" fill="#617087">Can it stay healthy for hours or days?</text>
+    <line x1="30" y1="165" x2="480" y2="165" stroke="#cbd7e8" stroke-width="2"/>
+    <path d="M30 165 L58 115 L460 115" fill="none" stroke="#7c3aed" stroke-width="7" stroke-linecap="round"/>
+    <path d="M58 115 L460 115 L460 165 L58 165 Z" fill="#ddd6fe" opacity=".6"/>
+    <path d="M120 95 L420 95" stroke="#7c3aed" stroke-width="2" stroke-dasharray="7 7"/>
+    <text x="206" y="87" font-family="Arial" font-size="12" fill="#7c3aed">a long, steady run</text>
+  </g>
+  <text x="1052" y="646" font-family="Arial" font-size="12" fill="#8995a6">Time →</text>
+</svg>

@@ -1,0 +1,50 @@
+{
+  "name": "soak-test-lab",
+  "private": true,
+  "version": "1.0.0",
+  "description": "An interactive lab for learning how soak tests expose slow, cumulative system failures.",
+  "license": "MIT",
+  "homepage": "https://talaatmagdyx.github.io/soak-test-lab/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/talaatmagdyx/soak-test-lab.git"
+  },
+  "bugs": {
+    "url": "https://github.com/talaatmagdyx/soak-test-lab/issues"
+  },
+  "keywords": [
+    "soak-testing",
+    "performance-testing",
+    "system-design",
+    "reliability",
+    "k6"
+  ],
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "tsx --test src/__tests__/*.test.ts",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "22.15.3",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "5.1.1",
+    "tsx": "4.20.5",
+    "typescript": "5.9.3",
+    "vite": "7.3.6"
+  },
+  "overrides": {
+    "esbuild": "0.25.12"
+  }
+}

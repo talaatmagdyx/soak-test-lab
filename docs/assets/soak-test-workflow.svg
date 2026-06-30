@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">A simple soak test workflow</title>
+  <desc id="desc">Five steps show choosing normal traffic, setting a long duration, monitoring trends, checking thresholds, and fixing and repeating.</desc>
+  <rect width="1200" height="430" rx="32" fill="#f5f7fb"/>
+  <text x="60" y="66" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#152238">A soak test can be planned in five simple steps</text>
+  <text x="60" y="97" font-family="Arial, sans-serif" font-size="15" fill="#657186">Keep the load realistic. The long duration is what makes the test useful.</text>
+  <g transform="translate(55 145)">
+    <g transform="translate(0 0)">
+      <rect width="190" height="190" rx="18" fill="#ffffff" stroke="#dce3ed"/>
+      <circle cx="32" cy="32" r="17" fill="#dbeafe"/><text x="27" y="38" font-family="Arial" font-size="16" font-weight="700" fill="#2563eb">1</text>
+      <text x="20" y="88" font-family="Arial" font-size="17" font-weight="700" fill="#152238">Choose normal load</text>
+      <text x="20" y="116" font-family="Arial" font-size="13" fill="#657186">Use expected users</text><text x="20" y="137" font-family="Arial" font-size="13" fill="#657186">and request rates.</text>
+    </g>
+    <path d="M196 95 L218 95" stroke="#9aa6b5" stroke-width="3"/><path d="M211 88 L219 95 L211 102" fill="none" stroke="#9aa6b5" stroke-width="3"/>
+    <g transform="translate(224 0)">
+      <rect width="190" height="190" rx="18" fill="#ffffff" stroke="#dce3ed"/>
+      <circle cx="32" cy="32" r="17" fill="#ede9fe"/><text x="27" y="38" font-family="Arial" font-size="16" font-weight="700" fill="#7c3aed">2</text>
+      <text x="20" y="88" font-family="Arial" font-size="17" font-weight="700" fill="#152238">Choose duration</text>
+      <text x="20" y="116" font-family="Arial" font-size="13" fill="#657186">Cross token, cache,</text><text x="20" y="137" font-family="Arial" font-size="13" fill="#657186">and job boundaries.</text>
+    </g>
+    <path d="M420 95 L442 95" stroke="#9aa6b5" stroke-width="3"/><path d="M435 88 L443 95 L435 102" fill="none" stroke="#9aa6b5" stroke-width="3"/>
+    <g transform="translate(448 0)">
+      <rect width="190" height="190" rx="18" fill="#ffffff" stroke="#dce3ed"/>
+      <circle cx="32" cy="32" r="17" fill="#dcfce7"/><text x="27" y="38" font-family="Arial" font-size="16" font-weight="700" fill="#059669">3</text>
+      <text x="20" y="88" font-family="Arial" font-size="17" font-weight="700" fill="#152238">Watch trends</text>
+      <text x="20" y="116" font-family="Arial" font-size="13" fill="#657186">Latency, errors,</text><text x="20" y="137" font-family="Arial" font-size="13" fill="#657186">memory, pools, queues.</text>
+    </g>
+    <path d="M644 95 L666 95" stroke="#9aa6b5" stroke-width="3"/><path d="M659 88 L667 95 L659 102" fill="none" stroke="#9aa6b5" stroke-width="3"/>
+    <g transform="translate(672 0)">
+      <rect width="190" height="190" rx="18" fill="#ffffff" stroke="#dce3ed"/>
+      <circle cx="32" cy="32" r="17" fill="#ffedd5"/><text x="27" y="38" font-family="Arial" font-size="16" font-weight="700" fill="#ea580c">4</text>
+      <text x="20" y="88" font-family="Arial" font-size="17" font-weight="700" fill="#152238">Check limits</text>
+      <text x="20" y="116" font-family="Arial" font-size="13" fill="#657186">Decide pass or fail</text><text x="20" y="137" font-family="Arial" font-size="13" fill="#657186">with clear thresholds.</text>
+    </g>
+    <path d="M868 95 L890 95" stroke="#9aa6b5" stroke-width="3"/><path d="M883 88 L891 95 L883 102" fill="none" stroke="#9aa6b5" stroke-width="3"/>
+    <g transform="translate(896 0)">
+      <rect width="190" height="190" rx="18" fill="#eff6ff" stroke="#93b4fb" stroke-width="2"/>
+      <circle cx="32" cy="32" r="17" fill="#fee2e2"/><text x="27" y="38" font-family="Arial" font-size="16" font-weight="700" fill="#dc2626">5</text>
+      <text x="20" y="88" font-family="Arial" font-size="17" font-weight="700" fill="#152238">Fix and repeat</text>
+      <text x="20" y="116" font-family="Arial" font-size="13" fill="#657186">Confirm the trend is</text><text x="20" y="137" font-family="Arial" font-size="13" fill="#657186">gone after the fix.</text>
+    </g>
+  </g>
+</svg>

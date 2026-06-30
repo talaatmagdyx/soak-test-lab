@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">Soak Test Lab social preview</title>
+  <desc id="desc">A dark social card for Soak Test Lab showing a slow failure curve over 24 hours.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07110f"/>
+      <stop offset="1" stop-color="#10251f"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dfff5a" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#dfff5a" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="1120" cy="80" r="300" fill="#75e6c2" opacity=".05"/>
+  <g transform="translate(72 66)">
+    <rect width="54" height="54" rx="14" fill="#dfff5a"/>
+    <path d="M14 38 L22 29 L29 33 L40 16" fill="none" stroke="#07110f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="72" y="23" fill="#dfff5a" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="4">SOAK TEST LAB</text>
+    <text x="72" y="49" fill="#7f958c" font-family="Arial, sans-serif" font-size="13" letter-spacing="2">ENDURANCE TESTING, MADE VISIBLE</text>
+  </g>
+  <text x="72" y="222" fill="#f2f7f1" font-family="Georgia, serif" font-size="67" font-weight="400">Find the failures</text>
+  <text x="72" y="296" fill="#dfff5a" font-family="Georgia, serif" font-size="67" font-style="italic">that take time.</text>
+  <text x="76" y="347" fill="#9aaba3" font-family="Arial, sans-serif" font-size="19">16 interactive scenarios · deterministic metrics · safe local simulation</text>
+  <g transform="translate(700 165)">
+    <rect width="500" height="330" rx="22" fill="#0b1713" stroke="#31473e" stroke-width="2"/>
+    <text x="28" y="42" fill="#80948a" font-family="Arial" font-size="12" letter-spacing="2">MEMORY OVER TIME</text>
+    <line x1="28" y1="253" x2="470" y2="253" stroke="#314239"/>
+    <line x1="28" y1="83" x2="470" y2="83" stroke="#ff7b79" stroke-dasharray="7 8"/>
+    <text x="395" y="72" fill="#ff7b79" font-family="Arial" font-size="11">LIMIT</text>
+    <path d="M28 245 C95 242 142 236 195 220 S286 177 334 139 S403 82 459 45 L459 253 L28 253 Z" fill="url(#area)"/>
+    <path d="M28 245 C95 242 142 236 195 220 S286 177 334 139 S403 82 459 45" fill="none" stroke="#dfff5a" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="403" cy="82" r="9" fill="#ff7b79"/>
+    <text x="28" y="286" fill="#70837a" font-family="Arial" font-size="11">0 MIN</text>
+    <text x="408" y="286" fill="#70837a" font-family="Arial" font-size="11">24 HOURS</text>
+  </g>
+  <g transform="translate(74 416)">
+    <rect width="156" height="42" rx="21" fill="#162820" stroke="#355044"/>
+    <text x="28" y="27" fill="#b8c7bf" font-family="Arial" font-size="13">LOAD · STRESS</text>
+    <rect x="168" width="153" height="42" rx="21" fill="#162820" stroke="#355044"/>
+    <text x="196" y="27" fill="#b8c7bf" font-family="Arial" font-size="13">SPIKE · SOAK</text>
+  </g>
+  <text x="74" y="568" fill="#60746a" font-family="Arial" font-size="13">talaatmagdyx.github.io/soak-test-lab</text>
+</svg>
